@@ -3,8 +3,8 @@ name: frontend-hard-test
 description: >-
   Universal hard frontend testing script for any web application: ERP, CRM, POS,
   e-commerce, SaaS dashboard, admin panel, booking system, or business website
-  with forms. Use whenever Ahmad says "hard test karo frontend ka", asks for a
-  hard/full frontend test, a bug hunt, or whole-app frontend QA on any project.
+  with forms. Use whenever the user asks to hard test the frontend, run a
+  full frontend test, a bug hunt, or whole-app frontend QA on any project.
   Walk every screen, element, function and chain as a real user, attack wrong
   inputs, permissions, layout, scroll, devices and silent truncation, and report
   bugs by severity with evidence. Frontend only, plus the frontend link with
@@ -14,24 +14,19 @@ description: >-
 
 # Frontend Hard Test
 
-## Standing orders (Ahmad, 2026-12-23)
+## How to run this skill
 
-- When Ahmad says "hard test karo frontend ka" (or asks for a hard/full frontend
-  test or bug hunt) on any project, run the full script below, adapted to that
-  project: replace the example names (bill, party, product) with the project's
-  own names (order, customer, item), map its screens, roles and chains first,
-  then follow the phases in order. Do not shrink it to a happy-path pass.
-- This skill is a living document. Whenever a new testing technique, bug class
-  or check is discovered in any project, add it to the right phase of this
-  script in the same round, record it in the repo CHANGELOG, keep the internal
-  skill copy and the public GitHub repo copy identical, push the update to the
-  public repo, and tell Ahmad in one line what was added. Never put private
-  data, credentials, client names or project secrets into the public version;
-  generalize the lesson first.
-- Copies: internal skill at `~/workspace/custom-skills/frontend-hard-test/`,
-  repo package at `~/workspace/frontend-hard-test/`, standalone script at
-  `~/workspace/your_files/frontend-testing-script-universal.md`. Update all
-  three together so they never drift.
+- When the user asks for a hard/full frontend test or bug hunt on any project,
+  run the full script below, adapted to that project: replace the example
+  names (bill, party, product) with the project's own names (order, customer,
+  item), map its screens, roles and chains first, then follow the phases in
+  order. Do not shrink it to a happy-path pass.
+- Report bugs by severity with evidence, following section 22, and finish with
+  the pass/fail sign-off in section 24.
+- This skill is a living document. Whenever a new testing technique or bug
+  class is discovered, add it to the right phase and record it in the
+  CHANGELOG. The canonical public copy lives at
+  https://github.com/ahmadqureshi00/Frontend-test-skill
 
 ---
 
